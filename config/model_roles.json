@@ -1,0 +1,20 @@
+{
+  "glm": {
+    "role": "spread_editor",
+    "provider_name_contains": "glm",
+    "env_token": "GLM_ANTHROPIC_AUTH_TOKEN",
+    "env_base_url": "GLM_ANTHROPIC_BASE_URL",
+    "env_model": "GLM_MODEL",
+    "default_base_url": "https://open.bigmodel.cn/api/anthropic",
+    "default_model": "glm-5.1"
+  },
+  "deepseek": {
+    "roles": ["fact_checker", "chinese_reader_representative"],
+    "provider_name_contains": "deepseek",
+    "env_token": "DEEPSEEK_ANTHROPIC_AUTH_TOKEN",
+    "env_base_url": "DEEPSEEK_ANTHROPIC_BASE_URL",
+    "env_model": "DEEPSEEK_MODEL",
+    "default_base_url": "https://api.deepseek.com/anthropic",
+    "default_model": "DeepSeek-V4-Flash"
+  }
+}
